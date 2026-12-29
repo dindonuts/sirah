@@ -1,0 +1,1 @@
+const SOURCES=["Al-Qur’an dan terjemahan Kementerian Agama RI","Sahih al-Bukhari dan Sahih Muslim (teks dari dataset terbuka fawazahmed0/hadith-api)","Tafsir Ibnu Katsir, Ath-Thabari, Al-Qurthubi, As-Sa’di (pedoman pengembangan, belum dikutip)","quran-json (teks ayat dan terjemahan, CC BY-SA 4.0)"];
